@@ -27,9 +27,10 @@ M.ScE candidate at the University of New Brunswick (graduating August 2027), wor
 
 | Area | Tools |
 |---|---|
-| 🎛️ Control & robotics | `ROS2` `CasADi` `NMPC` `Kinematics & dynamics` |
-| 🧠 Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `MediaPipe` |
-| 🔌 Embedded | `C` `STM32 HAL` `STM32CubeMX` `MPLAB X` |
+| 🎛️ Control & robotics | `ROS2` `Model predictive control` `CasADi` |
+| 🧠 Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `scikit-learn` `MediaPipe` |
+| 💻 Languages | `Python` `C` `C++` `MATLAB` |
+| 🔌 Embedded | `STM32 HAL` `STM32CubeMX` `MPLAB X` |
 | 🖥️ Simulation & design | `MuJoCo` `Gazebo` `MATLAB/Simulink` `SolidWorks` `Fusion` `Inventor` |
 
 </div>
@@ -76,7 +77,7 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 **Built with:** `C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
 
 ### Competition Fuel Transporter Robot
-🏆 *Team competition · Sep 2024 – Jan 2025 ·* 🥈 *2nd of 8 teams*
+🏆 *Team competition · Sep 2024 – Jan 2025 ·* 🥈 *2nd of 8 teams · [firmware on GitHub](https://github.com/sudishp123/Fuel_Transporter_Firmware)*
 
 A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
@@ -96,9 +97,9 @@ A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, 
 
 | Repo | About |
 |---|---|
+| [ReliefF_Feature_Selection](https://github.com/sudishp123/ReliefF_Feature_Selection) | Does ReliefF feature selection help? 5 classifiers on 16 datasets with nested 10-fold CV (CS 6735) |
 | [RL_HuggingFace](https://github.com/sudishp123/RL_HuggingFace) | Deep RL coursework from the Hugging Face course |
 | [Course_IBM_DLRL](https://github.com/sudishp123/Course_IBM_DLRL) | IBM Deep Learning and Reinforcement Learning course code |
-| [CS6735_final_project](https://github.com/sudishp123/CS6735_final_project) | CS 6735 final project |
 | [Smart_Box](https://github.com/sudishp123/Smart_Box) | Code for the Smart Box project |
 | [PL-Predictor](https://github.com/sudishp123/PL-Predictor) | Predicting Premier League matches with machine learning |
 
