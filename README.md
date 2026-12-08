@@ -4,42 +4,42 @@
 
 M.ScE candidate at the University of New Brunswick (graduating August 2027), working where optimal control meets reinforcement learning.
 
-[sudhishpoojary.com](https://sudhishpoojary.com) · [LinkedIn](https://linkedin.com/in/sudhish-poojary) · [Email](mailto:sudishp123@gmail.com)
+🌐 [sudhishpoojary.com](https://sudhishpoojary.com) · 💼 [LinkedIn](https://linkedin.com/in/sudhish-poojary) · ✉️ [Email](mailto:sudishp123@gmail.com)
 
-> **Research focus:** deep RL-augmented nonlinear model predictive control (NMPC) for collaborative 6-DOF robotic manipulation.
+> 🔬 **Research focus:** deep RL-augmented nonlinear model predictive control (NMPC) for collaborative 6-DOF robotic manipulation.
 
-## At a glance
+## 🧭 At a glance
 
 <div align="center">
 
 | Project | What it is | When |
 |---|---|---|
-| [DRL-augmented NMPC](#drl-augmented-nmpc-for-collaborative-manipulation) | Thesis: RL that tunes an MPC controller for two collaborating arms | Sep 2025 – now |
-| [Hand-pose teleoperation](#vision-based-robot-arm-teleoperation) | Drive a real robot arm with your bare hand through a camera | Dec 2026 – now |
-| [Torsion testing machine](#high-temperature-torsion-testing-machine) | STM32-controlled hot-rolling simulator for an alloy research lab | Sep 2024 – Jul 2025 |
-| [Fuel transporter robot](#competition-fuel-transporter-robot) | Dual-mechanism competition robot, 2nd of 8 teams | Sep 2024 – Jan 2025 |
+| 🦾 [DRL-augmented NMPC](#drl-augmented-nmpc-for-collaborative-manipulation) | Thesis: RL that tunes an MPC controller for two collaborating arms | Sep 2025 – now |
+| ✋ [Hand-pose teleoperation](#vision-based-robot-arm-teleoperation) | Drive a real robot arm with your bare hand through a camera | Dec 2026 – now |
+| ⚙️ [Torsion testing machine](#high-temperature-torsion-testing-machine) | STM32-controlled hot-rolling simulator for an alloy research lab | Sep 2024 – Jul 2025 |
+| 🏁 [Fuel transporter robot](#competition-fuel-transporter-robot) | Dual-mechanism competition robot, 2nd of 8 teams | Sep 2024 – Jan 2025 |
 
 </div>
 
-## Toolbox
+## 🧰 Toolbox
 
 <div align="center">
 
 | Area | Tools |
 |---|---|
-| Control & robotics | `ROS2` `CasADi` `NMPC` `Kinematics & dynamics` |
-| Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `MediaPipe` |
-| Embedded | `C` `STM32 HAL` `STM32CubeMX` `MPLAB X` |
-| Simulation & design | `MuJoCo` `Gazebo` `MATLAB/Simulink` `SolidWorks` `Fusion` `Inventor` |
+| 🎛️ Control & robotics | `ROS2` `CasADi` `NMPC` `Kinematics & dynamics` |
+| 🧠 Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `MediaPipe` |
+| 🔌 Embedded | `C` `STM32 HAL` `STM32CubeMX` `MPLAB X` |
+| 🖥️ Simulation & design | `MuJoCo` `Gazebo` `MATLAB/Simulink` `SolidWorks` `Fusion` `Inventor` |
 
 </div>
 
 ---
 
-## Projects
+## 🛠️ Projects
 
 ### DRL-Augmented NMPC for Collaborative Manipulation
-*M.ScE thesis · Sep 2025 – present · code private for now*
+*🎓 M.ScE thesis · Sep 2025 – present · code private for now*
 
 Model predictive control is great at respecting constraints, but its cost weights are usually hand-tuned and fixed. My thesis lets a **reinforcement learning policy retune those weights on the fly**, so two collaborating robotic arms can track end-effector trajectories under **dynamic constraints** without manual re-tuning.
 
@@ -51,7 +51,7 @@ Model predictive control is great at respecting constraints, but its cost weight
 **Built with:** `Python` `CasADi` `Stable Baselines3` `PyTorch` `Gymnasium`
 
 ### Vision-Based Robot Arm Teleoperation
-*Side project · Dec 2026 – present · repo coming soon*
+*🚧 Side project · Dec 2026 – present · repo coming soon*
 
 Point a camera at your hand and the **physical robot arm follows**: no gloves, markers, or joysticks. The goal is an intuitive, low-cost way to teleoperate a manipulator.
 
@@ -63,7 +63,7 @@ Point a camera at your hand and the **physical robot arm follows**: no gloves, m
 **Built with:** `Python` `MediaPipe`
 
 ### High-Temperature Torsion Testing Machine
-*Built for the UNB Alloy Research Lab · Sep 2024 – Jul 2025 · [firmware on GitHub](https://github.com/sudishp123/Torsion_Machine_Firmware)*
+*🔬 Built for the UNB Alloy Research Lab · Sep 2024 – Jul 2025 · [firmware on GitHub](https://github.com/sudishp123/Torsion_Machine_Firmware)*
 
 A hot-rolling simulator that **twists heated metal specimens at a controlled strain rate** while measuring torque, so researchers can study how alloys deform during hot rolling. I designed the machine and wrote both the STM32 firmware and the PC-side GUI.
 
@@ -76,7 +76,7 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 **Built with:** `C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
 
 ### Competition Fuel Transporter Robot
-*Team competition · Sep 2024 – Jan 2025 · 🥈 2nd of 8 teams*
+*🏆 Team competition · Sep 2024 – Jan 2025 · 🥈 2nd of 8 teams*
 
 A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
@@ -90,7 +90,7 @@ A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, 
 
 ---
 
-## More on my GitHub
+## 📂 More on my GitHub
 
 <div align="center">
 
