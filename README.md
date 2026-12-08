@@ -4,10 +4,20 @@ M.ScE candidate in Mechanical Engineering at the University of New Brunswick, wo
 
 [Website](https://sudhishpoojary.com) · [LinkedIn](https://linkedin.com/in/sudhish-poojary) · [Email](mailto:sudishp123@gmail.com)
 
-- **Robotics & control:** ROS2 (Jazzy), NMPC, CasADi, kinematics & dynamics
-- **ML & vision:** deep RL (PPO), RLlib, PyTorch, Gymnasium, MediaPipe
+- **Robotics & control:** ROS2, NMPC, CasADi, kinematics & dynamics
+- **ML & vision:** deep RL, RLlib, PyTorch, Gymnasium, MediaPipe
 - **Languages & embedded:** Python, C, MATLAB, STM32
 - **Simulation & CAD:** MuJoCo, Gazebo, Simulink, SolidWorks, Fusion, Inventor
+
+## Thesis research
+
+### DRL-Augmented Model Predictive Control for Robotic Manipulation · *Sep 2025 – Present*
+`Python` `CasADi` `RLlib`
+
+A control framework for two collaborating robotic arms, targeting end-effector trajectory tracking under dynamic constraints.
+- Symbolic forward kinematics and a geometric Jacobian in CasADi, embedded directly into the NMPC cost function and solver chain.
+- Hierarchical architecture where an RL policy (RLlib) runs on a slower timescale to adaptively tune NMPC cost weights.
+- *Code will be released when the repository is made public.*
 
 ## Projects
 
