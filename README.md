@@ -66,7 +66,7 @@ Point a camera at your hand and the **physical robot arm follows**: no gloves, m
 ### High-Temperature Torsion Testing Machine
 🔬 *Built for the UNB Alloy Research Lab · Sep 2024 – Jul 2025 · [firmware on GitHub](https://github.com/sudishp123/Torsion_Machine_Firmware)*
 
-A hot-rolling simulator that **twists heated metal specimens at a controlled strain rate** while measuring torque, so researchers can study how alloys deform during hot rolling. I designed the machine and wrote both the STM32 firmware and the PC-side GUI.
+A hot-rolling simulator that **twists heated metal specimens at a controlled strain rate** while measuring torque, so researchers can study how alloys deform during hot rolling. I developed the electrical design of the machine (along with the E-stop wiring) and wrote the STM32 firmware and the UART communication with a GUI built for the machine.
 
 **What I built**
 - **Closed-loop stepper speed control** with timer-generated step pulses and **quadrature encoder** feedback for precise strain-rate regulation
@@ -75,6 +75,8 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 - An **interrupt/DMA-driven UART** link to a **Python GUI** for real-time DAQ, with strain-rate and temperature control and live stress–strain output
 
 **Built with:** `C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
+
+**Credots**: developed with **Malcolm Dunphy**, **Tristan Pitt**, **Gerry Bidgood** in collaboration with UNB's Alloy Design Research Laboratory
 
 ### Competition Fuel Transporter Robot
 🏆 *Team competition · Sep 2024 – Jan 2025 ·* 🥈 *2nd of 8 teams · [firmware on GitHub](https://github.com/sudishp123/Fuel_Transporter_Project)*
@@ -86,7 +88,7 @@ A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, 
 - **Joystick-to-drive mixing**: converts stick input to magnitude and angle and drives both motor sides through PWM
 - **Mechanism control** from the transmitter's switches and knobs: a two-servo arm, a two-servo claw, the vacuum impeller, and a vacuum gate that **opens automatically when a proximity sensor detects a fuel cell**
 
-**Credits:** built with **Derek Clement**, who designed and built the **vacuum-based intake system**, the **chassis**, and the other **3D-printed parts**.
+**Credits:** built with **Derek Clement**
 
 **Built with:** `C` `MPLAB X IDE` `Autodesk Fusion` `3D Printing`
 
