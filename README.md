@@ -2,7 +2,7 @@
 
 **Mechanical engineer building robots that plan, learn, and move.**
 
-M.ScE candidate at the University of New Brunswick (graduating April 2027), working where optimal control meets reinforcement learning.
+M.ScE candidate at the University of New Brunswick (graduating August 2027), working where optimal control meets reinforcement learning.
 
 [sudhishpoojary.com](https://sudhishpoojary.com) · [LinkedIn](https://linkedin.com/in/sudhish-poojary) · [Email](mailto:sudishp123@gmail.com)
 
