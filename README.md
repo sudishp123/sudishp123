@@ -81,10 +81,6 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 
 A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
-<p align="center">
-  <img src="https://github.com/sudishp123/Fuel_Transporter_Project/raw/main/media/demo.gif" width="220" alt="The robot vacuums a fuel cell into its container, then the claw and servo arm set the container on the platform">
-</p>
-
 **What I built**
 - Firmware in C on a dsPIC33 with a **FlySky RC controller over UART (iBUS)**
 - **Joystick-to-drive mixing**: converts stick input to magnitude and angle and drives both motor sides through PWM
