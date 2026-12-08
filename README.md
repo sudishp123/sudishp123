@@ -77,7 +77,7 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 **Built with:** `C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
 
 ### Competition Fuel Transporter Robot
-🏆 *Team competition · Sep 2024 – Jan 2025 ·* 🥈 *2nd of 8 teams · [firmware on GitHub](https://github.com/sudishp123/Fuel_Transporter_Firmware)*
+🏆 *Team competition · Sep 2024 – Jan 2025 ·* 🥈 *2nd of 8 teams · [firmware on GitHub](https://github.com/sudishp123/Fuel_Transporter_Project)*
 
 A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
