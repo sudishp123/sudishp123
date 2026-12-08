@@ -10,6 +10,8 @@ M.ScE candidate at the University of New Brunswick (graduating August 2027), wor
 
 ## At a glance
 
+<div align="center">
+
 | Project | What it is | When |
 |---|---|---|
 | [DRL-augmented NMPC](#drl-augmented-nmpc-for-collaborative-manipulation) | Thesis: RL that tunes an MPC controller for two collaborating arms | Sep 2025 – now |
@@ -17,7 +19,11 @@ M.ScE candidate at the University of New Brunswick (graduating August 2027), wor
 | [Torsion testing machine](#high-temperature-torsion-testing-machine) | STM32-controlled hot-rolling simulator for an alloy research lab | Sep 2024 – Jul 2025 |
 | [Fuel transporter robot](#competition-fuel-transporter-robot) | Dual-mechanism competition robot, 2nd of 8 teams | Sep 2024 – Jan 2025 |
 
+</div>
+
 ## Toolbox
+
+<div align="center">
 
 | Area | Tools |
 |---|---|
@@ -25,6 +31,8 @@ M.ScE candidate at the University of New Brunswick (graduating August 2027), wor
 | Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `MediaPipe` |
 | Embedded | `C` `STM32 HAL` `STM32CubeMX` `MPLAB X` |
 | Simulation & design | `MuJoCo` `Gazebo` `MATLAB/Simulink` `SolidWorks` `Fusion` `Inventor` |
+
+</div>
 
 ---
 
@@ -84,6 +92,8 @@ A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, 
 
 ## More on my GitHub
 
+<div align="center">
+
 | Repo | About |
 |---|---|
 | [RL_HuggingFace](https://github.com/sudishp123/RL_HuggingFace) | Deep RL coursework from the Hugging Face course |
@@ -91,3 +101,5 @@ A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, 
 | [CS6735_final_project](https://github.com/sudishp123/CS6735_final_project) | CS 6735 final project |
 | [Smart_Box](https://github.com/sudishp123/Smart_Box) | Code for the Smart Box project |
 | [PL-Predictor](https://github.com/sudishp123/PL-Predictor) | Predicting Premier League matches with machine learning |
+
+</div>
