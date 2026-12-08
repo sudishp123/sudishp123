@@ -1,99 +1,92 @@
-## Sudhish Poojary | Robotics & Control
+# Sudhish Poojary
 
-M.ScE @ UNB · Graduating April 2027
+**Mechanical engineer building robots that plan, learn, and move.**
 
-**Research:** Deep RL-augmented nonlinear model predictive control (NMPC) for collaborative 6-DOF robotic manipulation.
+M.ScE candidate at the University of New Brunswick (graduating April 2027), working where optimal control meets reinforcement learning.
 
-**Overview of Projects**
+[sudhishpoojary.com](https://sudhishpoojary.com) · [LinkedIn](https://linkedin.com/in/sudhish-poojary) · [Email](mailto:sudishp123@gmail.com)
 
-- 🦾 **Thesis: DRL-augmented NMPC:** Developing an NMPC framework for two collaborating robotic arms, targeting end-effector trajectory tracking under dynamic constraints. Implemented symbolic forward kinematics and a geometric Jacobian in CasADi, embedded directly into the NMPC cost function and solver chain. Designing a hierarchical architecture where an RL policy (Stable Baselines3) runs on a slower timescale to adaptively tune NMPC cost weights.
+> **Research focus:** deep RL-augmented nonlinear model predictive control (NMPC) for collaborative 6-DOF robotic manipulation.
 
-- ✋ **Vision-based robot arm teleoperation:** Building a teleoperation system that maps real-time camera hand pose to commands for a physical robotic arm. MediaPipe hand landmarks translate wrist pose and finger gestures into end-effector motion and gripper control.
+## At a glance
 
-- 🔥 **High-temperature torsion testing machine:** Designed and built a hot-rolling simulator for the UNB Alloy Research Lab. Implemented closed-loop stepper motor speed control on an STM32 with quadrature encoder feedback for precise strain-rate regulation, plus a Python GUI for real-time DAQ with live stress–strain output.
+| Project | What it is | When |
+|---|---|---|
+| [DRL-augmented NMPC](#drl-augmented-nmpc-for-collaborative-manipulation) | Thesis: RL that tunes an MPC controller for two collaborating arms | Sep 2025 – now |
+| [Hand-pose teleoperation](#vision-based-robot-arm-teleoperation) | Drive a real robot arm with your bare hand through a camera | Dec 2026 – now |
+| [Torsion testing machine](#high-temperature-torsion-testing-machine) | STM32-controlled hot-rolling simulator for an alloy research lab | Sep 2024 – Jul 2025 |
+| [Fuel transporter robot](#competition-fuel-transporter-robot) | Dual-mechanism competition robot, 2nd of 8 teams | Sep 2024 – Jan 2025 |
 
-- 🤖 **Competition fuel transporter robot:** Designed and programmed a dual-mechanism robot (vacuum intake + claw) with UART-based FlySky RC control in C; placed 2nd of 8 teams in a live robotics competition.
+## Toolbox
 
-**Stack:** `Python` · `C` · `ROS2` · `CasADi` · `Stable Baselines3` · `PyTorch` · `Gymnasium` · `MuJoCo` · `MediaPipe` · `STM32` · `MATLAB`
-
-[Website](https://sudhishpoojary.com) · [LinkedIn](https://linkedin.com/in/sudhish-poojary) · [Email](mailto:sudishp123@gmail.com)
+| Area | Tools |
+|---|---|
+| Control & robotics | `ROS2` `CasADi` `NMPC` `Kinematics & dynamics` |
+| Learning & vision | `Stable Baselines3` `PyTorch` `Gymnasium` `MediaPipe` |
+| Embedded | `C` `STM32 HAL` `STM32CubeMX` `MPLAB X` |
+| Simulation & design | `MuJoCo` `Gazebo` `MATLAB/Simulink` `SolidWorks` `Fusion` `Inventor` |
 
 ---
 
-## 🦾 Robotics and Control Projects
+## Projects
 
-### DRL-Augmented NMPC for Collaborative Manipulation (Thesis)
+### DRL-Augmented NMPC for Collaborative Manipulation
+*M.ScE thesis · Sep 2025 – present · code private for now*
 
-→ Repository is private for now; code will be released when it is made public.
+Model predictive control is great at respecting constraints, but its cost weights are usually hand-tuned and fixed. My thesis lets a **reinforcement learning policy retune those weights on the fly**, so two collaborating robotic arms can track end-effector trajectories under **dynamic constraints** without manual re-tuning.
 
-**Python · CasADi · Nonlinear MPC · Stable Baselines3** My M.ScE thesis at UNB (Sep 2025 – present). A control framework for **two collaborating robotic arms** that combines **nonlinear model predictive control** with **deep reinforcement learning**. The NMPC handles constrained end-effector trajectory tracking, while an RL policy running on a slower timescale learns to retune the controller as conditions change.
+**What I built**
+- **Symbolic forward kinematics** and a **geometric Jacobian** in CasADi, embedded directly into the NMPC cost function and solver chain
+- End-effector trajectory tracking for **two arms working together**
+- A **two-timescale architecture**: the NMPC runs fast, while a Stable Baselines3 policy runs slower and adjusts the NMPC cost weights
 
-**Highlights**
-
-- Implemented **symbolic forward kinematics** and a **geometric Jacobian** in CasADi and embedded them directly into the NMPC cost function and solver chain
-- Formulated end-effector trajectory tracking for two arms under **dynamic constraints**
-- Designing a **hierarchical architecture** where a Stable Baselines3 policy adaptively tunes the NMPC cost weights instead of fixing them by hand
-
-**Stack**
-
-`Python` `CasADi` `Stable Baselines3` `PyTorch` `Gymnasium`
+**Built with:** `Python` `CasADi` `Stable Baselines3` `PyTorch` `Gymnasium`
 
 ### Vision-Based Robot Arm Teleoperation
+*Side project · Dec 2026 – present · repo coming soon*
 
-→ In progress (Dec 2026 – present); repository coming soon.
+Point a camera at your hand and the **physical robot arm follows**: no gloves, markers, or joysticks. The goal is an intuitive, low-cost way to teleoperate a manipulator.
 
-**Python · MediaPipe · Computer Vision** A teleoperation system that lets an operator drive a **physical robotic arm with their bare hand**. A camera tracks the operator's hand in real time, and its pose and gestures are mapped to arm motion, with no gloves, markers or controllers.
+**What I built**
+- **Real-time hand landmark tracking** from a camera feed with MediaPipe
+- **Wrist pose → end-effector motion** mapping for the arm
+- **Finger gestures → gripper control** (open / close)
 
-**Highlights**
-
-- Extracts **hand landmarks in real time** from a camera feed with MediaPipe hand tracking
-- Maps **wrist pose to end-effector motion** of the arm
-- Maps **finger gestures to gripper control** (open / close)
-
-**Stack**
-
-`Python` `MediaPipe`
+**Built with:** `Python` `MediaPipe`
 
 ### High-Temperature Torsion Testing Machine
+*Built for the UNB Alloy Research Lab · Sep 2024 – Jul 2025 · [firmware on GitHub](https://github.com/sudishp123/Torsion_Machine_Firmware)*
 
-→ [STM32 firmware repo](https://github.com/sudishp123/Torsion_Machine_Firmware)
+A hot-rolling simulator that **twists heated metal specimens at a controlled strain rate** while measuring torque, so researchers can study how alloys deform during hot rolling. I designed the machine and wrote both the STM32 firmware and the PC-side GUI.
 
-**STM32F103 · C (HAL) · Stepper control · Python GUI** A hot-rolling simulator built for the **UNB Alloy Research Lab** (Sep 2024 – Jul 2025). The machine twists heated metal specimens at a controlled **strain rate** while measuring torque, so researchers can study how alloys deform during hot rolling. I designed the mechanism and wrote the firmware and the PC-side GUI.
+**What I built**
+- **Closed-loop stepper speed control** with timer-generated step pulses and **quadrature encoder** feedback for precise strain-rate regulation
+- Conversion of the test parameters entered in the GUI (strain rate, strain, gauge length and diameter) into **step counts and pulse frequencies**
+- **Torque sensing** from a strain-gauge sensor through an instrumentation amplifier: **ADC + DMA** sampling, tare at startup, calibration, and moving-average + **EMA filtering**
+- An **interrupt/DMA-driven UART** link to a **Python GUI** for real-time DAQ, with strain-rate and temperature control and live stress–strain output
 
-**Highlights**
-
-- Closed-loop **stepper motor speed control** using timer-generated step pulses, with a **quadrature encoder** (hardware timer encoder mode) for feedback and precise strain-rate regulation
-- Converted the user's test parameters (strain rate, strain, gauge length and diameter) sent from the GUI into **motor step counts and pulse frequencies** on the microcontroller
-- **Torque measurement** from a strain-gauge torque sensor through an instrumentation amplifier, sampled with **ADC + DMA**, tared at startup, calibrated, and smoothed with moving-average and **EMA filtering**
-- **Interrupt/DMA-driven UART** link between the STM32 and a **Python GUI** for real-time DAQ, giving live control of strain rate and temperature with stress–strain output
-- Firmware built with STM32CubeMX, CMake and the ARM GCC toolchain
-
-**Stack**
-
-`C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
+**Built with:** `C` `STM32 HAL` `STM32CubeMX` `CMake` `Python` `Autodesk Inventor`
 
 ### Competition Fuel Transporter Robot
+*Team competition · Sep 2024 – Jan 2025 · 🥈 2nd of 8 teams*
 
-**C · MPLAB X IDE · Autodesk Fusion · 3D printing** A competition robot (Sep 2024 – Jan 2025) that combines two pickup mechanisms and is driven by an RC transmitter. It **placed 2nd out of 8 teams** in a live robotics competition.
+A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
-**Highlights**
+**What I built**
+- The **dual-mechanism** design: vacuum intake plus claw
+- Firmware in C with a **FlySky RC controller over UART**
+- Parts designed in Autodesk Fusion and **3D printed**
 
-- Designed a **dual-mechanism** robot: a **vacuum intake** plus a **claw**
-- Programmed the robot in C and integrated a **FlySky RC controller over UART**
-- Designed parts in Autodesk Fusion and fabricated them with **3D printing**
+**Built with:** `C` `MPLAB X IDE` `Autodesk Fusion` `3D Printing`
 
-**Stack**
+---
 
-`C` `MPLAB X IDE` `Autodesk Fusion` `3D Printing`
+## More on my GitHub
 
-## 📚 Other Repositories
-
-→ [RL_HuggingFace](https://github.com/sudishp123/RL_HuggingFace): deep RL coursework from the Hugging Face course
-
-→ [Course_IBM_DLRL](https://github.com/sudishp123/Course_IBM_DLRL): IBM Deep Learning and Reinforcement Learning course code
-
-→ [CS6735_final_project](https://github.com/sudishp123/CS6735_final_project): CS 6735 final project
-
-→ [Smart_Box](https://github.com/sudishp123/Smart_Box): code for the Smart Box project
-
-→ [PL-Predictor](https://github.com/sudishp123/PL-Predictor): predicting Premier League matches with machine learning
+| Repo | About |
+|---|---|
+| [RL_HuggingFace](https://github.com/sudishp123/RL_HuggingFace) | Deep RL coursework from the Hugging Face course |
+| [Course_IBM_DLRL](https://github.com/sudishp123/Course_IBM_DLRL) | IBM Deep Learning and Reinforcement Learning course code |
+| [CS6735_final_project](https://github.com/sudishp123/CS6735_final_project) | CS 6735 final project |
+| [Smart_Box](https://github.com/sudishp123/Smart_Box) | Code for the Smart Box project |
+| [PL-Predictor](https://github.com/sudishp123/PL-Predictor) | Predicting Premier League matches with machine learning |
