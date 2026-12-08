@@ -73,9 +73,10 @@ A hot-rolling simulator that **twists heated metal specimens at a controlled str
 A competition robot with **two pickup mechanisms**, a vacuum intake and a claw, driven live by an RC transmitter.
 
 **What I built**
-- The **dual-mechanism** design: vacuum intake plus claw
-- Firmware in C with a **FlySky RC controller over UART**
-- Parts designed in Autodesk Fusion and **3D printed**
+- Firmware in C on a dsPIC33 with a **FlySky RC controller over UART (iBUS)**
+- **Joystick-to-drive mixing**: converts stick input to magnitude and angle and drives both motor sides through PWM
+
+**Credits:** built with **Derek Clement**, who designed and built the **vacuum-based intake system**, the **chassis**, and the other **3D-printed parts**.
 
 **Built with:** `C` `MPLAB X IDE` `Autodesk Fusion` `3D Printing`
 
