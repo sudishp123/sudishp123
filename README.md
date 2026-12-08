@@ -4,7 +4,7 @@
 
 M.ScE candidate at the University of New Brunswick (graduating August 2027), working where optimal control meets reinforcement learning.
 
-🌐 [sudhishpoojary.com](https://sudhishpoojary.com) · 💼 [LinkedIn](https://linkedin.com/in/sudhish-poojary) · ✉️ [Email](mailto:sudishp123@gmail.com)
+💼 [LinkedIn](https://linkedin.com/in/sudhish-poojary) · ✉️ [Email](mailto:sudishp123@gmail.com)
 
 > 🔬 **Research focus:** deep RL-augmented nonlinear model predictive control (NMPC) for collaborative 6-DOF robotic manipulation.
 
